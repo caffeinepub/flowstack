@@ -1,0 +1,125 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Single-page marketing website for DoSphere with section-based navigation, consulting-focused content sections, and a pricing section featuring an auto-updating currency selector and in-site CTA actions (testimonials section removed).",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-single-page-marketing-website-for-flowstack-dosphere-with-a-top-navigation-containing-home-about-services-pricing-testimonials-contact-and-a-primary-cta-button-labeled-apply-for-a-strategy-session-navigation-items-must-smooth-scroll-to-the-corresponding-on-page-sections",
+      "title": "Create a single-page marketing website for Flowstack/DoSphere with a top navigation containing: Home, About, Services, Pricing, Testimonials, Contact; and a primary CTA button labeled “Apply for a Strategy Session”. Navigation items must smooth-scroll to the corresponding on-page sections.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-page-sections-and-user-facing-copy-exactly-as-provided-for-hero-who-we-work-with-what-we-solve-services-what-we-do-growth-framework-3-pillars-results-proof-highlights-testimonials-as-a-section-how-it-works-final-cta-and-footer-including-footer-nav-links",
+      "title": "Implement the page sections and user-facing copy exactly as provided for: Hero, Who We Work With, What We Solve, Services/What We Do, Growth Framework (3 pillars), Results/Proof highlights, Testimonials (as a section), How It Works, Final CTA, and Footer (including footer nav links).",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-pricing-section-with-a-currency-selector-supporting-usd-eur-gbp-chf-aud-cad-sgd-nzd-aed-sar-inr-display-three-plans-foundation-system-acceleration-system-enterprise-system-and-ensure-that-changing-the-selected-currency-automatically-updates-the-displayed-prices-for-all-plans",
+      "title": "Build the Pricing section with a currency selector supporting: USD, EUR, GBP, CHF, AUD, CAD, SGD, NZD, AED, SAR, INR. Display three plans: Foundation System, Acceleration System, Enterprise System; and ensure that changing the selected currency automatically updates the displayed prices for all plans.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-for-each-pricing-plan-s-apply-now-button-trigger-an-in-site-action-first-before-navigating-to-external-links-open-an-on-site-modal-that-captures-the-user-s-intent-at-minimum-name-email-selected-plan-selected-currency-and-requires-an-explicit-confirmation-action-after-confirmation-open-the-plan-s-external-link-in-a-new-tab",
+      "title": "For each pricing plan’s “Apply now” button, trigger an in-site action first (before navigating to external links): open an on-site modal that captures the user’s intent (at minimum: name, email, selected plan, selected currency) and requires an explicit confirmation action. After confirmation, open the plan’s external link in a new tab.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-wire-all-ctas-labeled-apply-for-a-strategy-session-header-cta-hero-primary-cta-services-cta-how-it-works-cta-final-cta-button-to-trigger-a-consistent-in-site-action-the-same-modal-flow-as-pricing-but-with-plan-optional-without-requiring-backend-integration",
+      "title": "Wire all CTAs labeled “Apply for a Strategy Session” (header CTA, hero primary CTA, services CTA, how-it-works CTA, final CTA button) to trigger a consistent in-site action (the same modal flow as pricing, but with plan optional), without requiring backend integration.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-coherent-distinct-visual-theme-across-the-whole-single-page-site-colors-typography-spacing-component-styling-appropriate-for-a-premium-growth-systems-consultancy-do-not-use-a-blue-and-purple-theme-ensure-responsive-layout-for-mobile-tablet-and-desktop",
+      "title": "Apply a coherent, distinct visual theme across the whole single-page site (colors, typography, spacing, component styling) appropriate for a premium growth-systems consultancy. Do not use a blue-and-purple theme. Ensure responsive layout for mobile, tablet, and desktop.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-generated-static-image-assets-logo-and-hero-background-to-the-project-and-render-them-in-the-header-hero-so-the-site-has-a-polished-brand-presence-without-relying-on-external-images",
+      "title": "Add generated static image assets (logo and hero background) to the project and render them in the header/hero so the site has a polished brand presence without relying on external images.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-all-user-facing-occurrences-of-the-brand-name-flowstack-with-dosphere-across-the-website-copy-and-any-static-content-strings",
+      "title": "Replace all user-facing occurrences of the brand name “Flowstack” with “DoSphere” across the website copy and any static content strings.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-remove-the-testimonials-client-reviews-section-from-the-single-page-website-content-so-it-no-longer-renders-as-a-section-in-the-page-flow",
+      "title": "Remove the Testimonials / client reviews section from the single-page website content so it no longer renders as a section in the page flow.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-remove-the-testimonials-item-from-all-navigation-link-sets-header-desktop-nav-header-mobile-nav-and-footer-nav-so-users-cannot-navigate-to-testimonials-and-smooth-scrolling-does-not-reference-that-section",
+      "title": "Remove the Testimonials item from all navigation link sets (header desktop nav, header mobile nav, and footer nav) so users cannot navigate to Testimonials and smooth-scrolling does not reference that section.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Build single-page website with navigation that scrolls to on-page sections (Home, About, Services, Pricing, Testimonials, Contact) and includes specified hero/sections/footer content and CTAs.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Pricing section: add currency selector (USD, EUR, GBP, CHF, AUD, CAD, SGD, NZD, AED, SAR, INR) and automatically update displayed plan prices when currency changes.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Pricing plan buttons should trigger an in-site action first (before any external link), using CTA text “Apply now”.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Replace all instances of “Flowstack” with “DoSphere” across the website copy/branding.",
+      "reqIds": [],
+      "status": "in_progress"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Remove the Testimonials / client reviews section from the single-page website navigation and page content.",
+      "reqIds": [],
+      "status": "in_progress"
+    }
+  ],
+  "projectName": "DoSphere",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

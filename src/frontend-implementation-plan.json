@@ -1,0 +1,73 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Rename Flowstack to DoSphere and remove Testimonials section",
+  "requirements": [
+    {
+      "id": "REQ-8",
+      "summary": "Replace all user-facing occurrences of “Flowstack” with “DoSphere” across site copy and static strings.",
+      "acceptanceCriteria": [
+        "No visible text on the site contains the word “Flowstack”.",
+        "Key marketing copy (e.g., hero description) uses “DoSphere” where “Flowstack” previously appeared."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Update the document title and any other static HTML text to use “DoSphere” instead of “Flowstack”."
+        },
+        {
+          "path": "frontend/src/components/sections/HeroSection.tsx",
+          "operation": "modify",
+          "description": "Update hero marketing copy to replace “Flowstack” with “DoSphere” while keeping the rest of the text unchanged."
+        },
+        {
+          "path": "frontend/src/components/sections/ServicesSection.tsx",
+          "operation": "modify",
+          "description": "Update the section intro copy to replace “Flowstack” with “DoSphere” while preserving the rest of the wording."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Remove the Testimonials / client reviews section so it no longer renders in the single-page content flow.",
+      "acceptanceCriteria": [
+        "The Testimonials section is not rendered in the main page content (e.g., it is not included in the main section stack).",
+        "There is no section with id=\"testimonials\" present in the DOM."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Remove the TestimonialsSection import and remove it from the main section stack so it is no longer rendered."
+        },
+        {
+          "path": "frontend/src/components/sections/TestimonialsSection.tsx",
+          "operation": "delete",
+          "description": "Delete the TestimonialsSection implementation to prevent accidental reintroduction of a section with id=\"testimonials\" and remove unused copy (including prior brand mentions)."
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Remove “Testimonials” from all navigation link sets so users cannot navigate to the removed section and smooth-scrolling never targets it.",
+      "acceptanceCriteria": [
+        "The header navigation does not display a “Testimonials” link on desktop or mobile.",
+        "The footer navigation does not display a “Testimonials” link.",
+        "All remaining nav links still smooth-scroll correctly to their sections without errors."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/SiteHeader.tsx",
+          "operation": "modify",
+          "description": "Remove the “Testimonials” item from the shared NAV_ITEMS array so it disappears from both desktop and mobile navigation and is no longer passed to smooth-scrolling."
+        },
+        {
+          "path": "frontend/src/components/SiteFooter.tsx",
+          "operation": "modify",
+          "description": "Remove the “Testimonials” item from the FOOTER_LINKS array so the footer no longer renders a Testimonials navigation button and never scrolls to that section."
+        }
+      ]
+    }
+  ]
+}

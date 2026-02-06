@@ -1,0 +1,74 @@
+{
+  "kind": "build_request",
+  "title": "Rename Flowstack to DoSphere and remove Testimonials section",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-8",
+      "text": "Replace all user-facing occurrences of the brand name “Flowstack” with “DoSphere” across the website copy and any static content strings.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-10",
+          "msg-12"
+        ],
+        "quotes": [
+          "Replace word flowstack to DoSphere"
+        ]
+      },
+      "acceptanceCriteria": [
+        "No visible text on the site contains the word “Flowstack”.",
+        "Key marketing copy (e.g., hero description) uses “DoSphere” where “Flowstack” previously appeared."
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Remove the Testimonials / client reviews section from the single-page website content so it no longer renders as a section in the page flow.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-10",
+          "msg-12"
+        ],
+        "quotes": [
+          "remove clients review because I'm just start this"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The Testimonials section is not rendered in the main page content (e.g., it is not included in the main section stack).",
+        "There is no section with id=\"testimonials\" present in the DOM."
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Remove the Testimonials item from all navigation link sets (header desktop nav, header mobile nav, and footer nav) so users cannot navigate to Testimonials and smooth-scrolling does not reference that section.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-10",
+          "msg-12"
+        ],
+        "quotes": [
+          "remove clients review because I'm just start this"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The header navigation does not display a “Testimonials” link on desktop or mobile.",
+        "The footer navigation does not display a “Testimonials” link.",
+        "All remaining nav links still smooth-scroll correctly to their sections without errors."
+      ]
+    }
+  ],
+  "constraints": [
+    "Frontend files listed as immutable by SYSTEM_CONTEXT must not be edited directly (compose them instead if needed).",
+    "Keep the application as a static marketing site (no backend integration required for these changes)."
+  ],
+  "nonGoals": [
+    "Rewriting or expanding other section copy beyond replacing the brand name “Flowstack” with “DoSphere”.",
+    "Adding new sections or new functionality unrelated to removing testimonials and renaming the brand."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}
